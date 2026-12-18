@@ -288,10 +288,10 @@ b, em { font-style: normal; }
 }
 .phone-apps {
   position: absolute;
-  top: 156px; left: 22px; right: 22px;
+  top: 150px; left: 14px; right: 14px;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 9px 10px;
+  gap: 8px 8px;
 }
 .phone-apps i {
   display: block;
@@ -328,7 +328,7 @@ b, em { font-style: normal; }
   position: relative;
   display: grid;
   place-items: center;
-  aspect-ratio: 1.16 / 1;
+  aspect-ratio: 1;
   border-radius: 8px;
   background: linear-gradient(160deg, #f2f5ff, #dfe4f5);
   box-shadow: 0 2px 5px rgba(0,0,0,.22), inset 0 1px 0 rgba(255,255,255,.9);
