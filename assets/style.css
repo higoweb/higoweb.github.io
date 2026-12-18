@@ -288,17 +288,17 @@ b, em { font-style: normal; }
 }
 .phone-apps {
   position: absolute;
-  top: 156px; left: 26px; right: 26px;
+  top: 156px; left: 22px; right: 22px;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px 14px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px 10px;
 }
 .phone-apps i {
   display: block;
-  aspect-ratio: 1;
-  border-radius: 15px;
+  aspect-ratio: 1.12 / 1;
+  border-radius: 11px;
   background: rgba(255,255,255,.14);
-  border: 1px solid rgba(255,255,255,.14);
+  border: 1px solid rgba(255,255,255,.2);
   backdrop-filter: blur(4px);
 }
 .phone-apps .a1 { background: linear-gradient(140deg, #ff4f7b, #ff8a5c); }
@@ -306,6 +306,10 @@ b, em { font-style: normal; }
 .phone-apps .a3 { background: linear-gradient(140deg, #d6ff3f, #4dffa8); }
 .phone-apps .a5 { background: linear-gradient(140deg, #ffd36e, #ff7a45); }
 .phone-apps .a7 { background: linear-gradient(140deg, #b47bff, #6b5bff); }
+.phone-apps .a9 { background: linear-gradient(140deg, #40c9a2, #167eaa); }
+.phone-apps .a10 { background: linear-gradient(140deg, #ff7e9f, #c23be8); }
+.phone-apps .a11 { background: linear-gradient(140deg, #95a5ff, #5755d9); }
+.phone-apps .a12 { background: linear-gradient(140deg, #ffc857, #f07b34); }
 /* Dock：五格，中间是 AI 环 */
 .phone-dock {
   position: absolute;
@@ -325,7 +329,7 @@ b, em { font-style: normal; }
   display: grid;
   place-items: center;
   aspect-ratio: 1;
-  border-radius: 11px;
+  border-radius: 14px;
   background: linear-gradient(160deg, #f2f5ff, #dfe4f5);
   box-shadow: 0 2px 5px rgba(0,0,0,.22), inset 0 1px 0 rgba(255,255,255,.9);
 }
