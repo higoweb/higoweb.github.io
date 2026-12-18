@@ -1508,7 +1508,7 @@ b, em { font-style: normal; }
 }
 .fish-card .mascot-art { background: linear-gradient(145deg, #dff4ff, #97d9ff); }
 .robot-card .mascot-art { background: linear-gradient(145deg, #eee9ff, #c6b8ff); }
-.xiaoyi-card .mascot-art { background: linear-gradient(145deg, #e6fbff, #acd8ff); }
+.xiaoyi-card .mascot-art { background: linear-gradient(145deg, #f2edff, #c5d9ff 48%, #ffd5ee); }
 .mascot-card-copy { padding: 24px 24px 26px; }
 .mascot-label { color: var(--blue); font-size: 11px; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; }
 .mascot-card h3 { margin: 7px 0 12px; font-size: 29px; line-height: 1.1; }
@@ -1544,15 +1544,15 @@ b, em { font-style: normal; }
 .robot-arm-right { right: 36px; rotate: -26deg; }
 
 /* 小艺 */
-.xiaoyi-orb { position: relative; width: 150px; height: 150px; display: grid; place-items: center; border: 3px solid var(--ink); border-radius: 50%; background: radial-gradient(circle at 35% 28%, #fff, #8fe7ff 36%, #4186ff 78%); box-shadow: 0 0 0 12px rgba(255,255,255,.4), 0 12px 0 rgba(20,17,15,.18); animation: xiaoyiFloat 3.2s ease-in-out infinite; }
+.xiaoyi-orb { position: relative; width: 150px; height: 150px; display: grid; place-items: center; border: 3px solid var(--ink); border-radius: 50%; background: radial-gradient(circle at 30% 23%, #fff 0 12%, #9eeeff 24%, #8877ff 57%, #ff78c8 92%); box-shadow: 0 0 0 10px rgba(137,120,255,.18), 0 0 0 20px rgba(255,120,200,.11), 0 12px 0 rgba(20,17,15,.18), 0 0 30px rgba(113,168,255,.55); animation: xiaoyiFloat 3.2s ease-in-out infinite; }
 .xiaoyi-orb::before, .xiaoyi-orb::after { content: ""; position: absolute; width: 26px; height: 14px; top: 58px; border: 3px solid var(--ink); border-radius: 50%; background: #fff; }
 .xiaoyi-orb::before { left: 34px; }
 .xiaoyi-orb::after { right: 34px; }
 .xiaoyi-orb span { position: relative; z-index: 2; margin-top: 94px; color: var(--ink); font-size: 18px; font-weight: 900; }
 .xiaoyi-orb i { position: absolute; width: 9px; height: 9px; top: 64px; left: 59px; z-index: 3; border-radius: 50%; background: var(--ink); box-shadow: 42px 0 var(--ink); }
-.xiaoyi-spark { position: absolute; color: var(--pink); font-size: 31px; font-weight: 900; }
+.xiaoyi-spark { position: absolute; color: #ff5fb8; font-size: 31px; font-weight: 900; text-shadow: 0 0 10px rgba(255,95,184,.45); }
 .spark-1 { top: 44px; left: 37px; }
-.spark-2 { right: 38px; bottom: 46px; color: var(--lime); }
+.spark-2 { right: 38px; bottom: 46px; color: #8273ff; text-shadow: 0 0 10px rgba(130,115,255,.5); }
 .xiaoyi-note { position: absolute; right: 18px; bottom: 27px; padding: 8px 10px; border: 2px solid var(--ink); border-radius: 10px; background: #fff; color: var(--ink-2); font-size: 10px; font-weight: 800; line-height: 1.35; rotate: 4deg; }
 @keyframes xiaoyiFloat { 50% { translate: 0 -7px; } }
 
