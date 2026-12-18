@@ -1444,3 +1444,142 @@ b, em { font-style: normal; }
   .billion-number { font-size: clamp(31px, 11vw, 54px); letter-spacing: -2px; }
   .billion-stamp { width: 76px; height: 76px; right: 14px; bottom: 16px; font-size: 11px; }
 }
+
+
+/* ===================== 吉祥物剧场 ===================== */
+.nav[data-page="mascots"] .nav-links a[data-page="mascots"] { color: var(--blue); }
+.mascot-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  align-items: center;
+  gap: 50px;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: clamp(78px, 11vw, 140px) clamp(18px, 4vw, 54px) 92px;
+}
+.mascot-hero h1 {
+  max-width: 850px;
+  margin: 0 0 24px;
+  font-size: clamp(42px, 7vw, 86px);
+  line-height: 1.05;
+  letter-spacing: -3px;
+  font-weight: 900;
+}
+.mascot-hero h1 em { color: var(--blue); font-style: normal; }
+.mascot-hero-copy > p:not(.kicker) { max-width: 650px; margin: 0; color: var(--ink-2); font-size: clamp(17px, 2vw, 21px); }
+.mascot-hero-copy .hero-cta { margin-top: 30px; }
+.mascot-hero-badge {
+  width: 250px;
+  height: 250px;
+  display: grid;
+  place-content: center;
+  justify-self: center;
+  text-align: center;
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  background: var(--lime);
+  box-shadow: 10px 10px 0 var(--pink);
+  rotate: 5deg;
+}
+.mascot-hero-badge span { font-family: "Arial Black", Impact, sans-serif; font-size: 40px; line-height: 1; }
+.mascot-hero-badge b { margin-top: 12px; font-size: 17px; }
+.mascot-hero-badge small { margin-top: 4px; color: var(--ink-2); font-size: 11px; letter-spacing: 1px; }
+.mascot-cast { background: var(--paper-2); }
+.mascot-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.mascot-card {
+  position: relative;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+  transition: transform .22s cubic-bezier(.2,.8,.2,1), box-shadow .22s;
+}
+.mascot-card:hover { transform: translate(-2px, -5px) rotate(-.4deg); box-shadow: var(--shadow); }
+.mascot-card:nth-child(2) { rotate: 1deg; background: #f9f6ee; }
+.mascot-card:nth-child(3) { rotate: -.7deg; background: #f7fbff; }
+.mascot-art {
+  position: relative;
+  height: 250px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-bottom: 2px solid var(--ink);
+}
+.fish-card .mascot-art { background: linear-gradient(145deg, #dff4ff, #97d9ff); }
+.robot-card .mascot-art { background: linear-gradient(145deg, #eee9ff, #c6b8ff); }
+.xiaoyi-card .mascot-art { background: linear-gradient(145deg, #e6fbff, #acd8ff); }
+.mascot-card-copy { padding: 24px 24px 26px; }
+.mascot-label { color: var(--blue); font-size: 11px; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; }
+.mascot-card h3 { margin: 7px 0 12px; font-size: 29px; line-height: 1.1; }
+.mascot-quote { margin: 0 0 15px; color: var(--ink); font-size: 16px; font-weight: 800; line-height: 1.55; }
+.mascot-card-copy > p:not(.mascot-quote) { margin: 0; color: var(--ink-2); font-size: 14px; line-height: 1.75; }
+.mascot-power { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 22px; padding-top: 12px; border-top: 2px dashed #c9c1b8; color: var(--ink-3); font-size: 12px; }
+.mascot-power b { color: var(--pink); font-family: ui-monospace, Consolas, monospace; font-size: 18px; }
+.mascot-official { display: inline-block; margin-top: 16px; color: var(--blue); font-size: 13px; font-weight: 800; border-bottom: 2px solid var(--blue); }
+
+/* 鱼 */
+.fish-body { position: relative; width: 170px; height: 116px; border: 3px solid var(--ink); border-radius: 58% 44% 48% 55%; background: linear-gradient(145deg, #ffcf4f, #ff7b45); box-shadow: 7px 7px 0 rgba(20,17,15,.22); transform: rotate(-4deg); }
+.fish-tail { position: absolute; width: 0; height: 0; border-top: 39px solid transparent; border-bottom: 39px solid transparent; border-right: 70px solid var(--pink); transform: translate(-88px, -3px) rotate(-8deg); filter: drop-shadow(3px 4px 0 var(--ink)); }
+.fish-fin { position: absolute; width: 65px; height: 28px; top: -17px; left: 57px; border: 3px solid var(--ink); border-bottom: 0; border-radius: 60px 60px 0 0; background: var(--lime); rotate: -10deg; }
+.fish-eye { position: absolute; width: 19px; height: 19px; top: 25px; left: 35px; border: 3px solid var(--ink); border-radius: 50%; background: #fff; }
+.fish-eye::after { content: ""; position: absolute; width: 7px; height: 7px; top: 3px; left: 4px; border-radius: 50%; background: var(--ink); }
+.fish-eye-2 { left: 60px; }
+.fish-mouth { position: absolute; right: -34px; top: 38px; width: 67px; height: 59px; border: 3px solid var(--ink); border-radius: 50%; background: var(--pink); box-shadow: inset 0 -8px 0 rgba(20,17,15,.15); }
+.fish-mouth::after { content: ""; position: absolute; width: 35px; height: 4px; top: 27px; left: 14px; background: var(--ink); rotate: -5deg; }
+.fish-word { position: absolute; right: 9px; top: 43px; z-index: 2; color: #fff; font-size: 11px; font-weight: 900; line-height: 1.1; text-align: center; rotate: 7deg; }
+
+/* 机器人 */
+.robot-antenna { position: absolute; top: 27px; width: 4px; height: 30px; background: var(--ink); }
+.robot-antenna::after { content: ""; position: absolute; width: 15px; height: 15px; left: -5px; top: -11px; border: 3px solid var(--ink); border-radius: 50%; background: var(--pink); }
+.robot-head { position: relative; z-index: 2; width: 150px; height: 105px; display: flex; align-items: center; justify-content: center; gap: 28px; border: 3px solid var(--ink); border-radius: 24px; background: var(--paper); box-shadow: 7px 7px 0 rgba(20,17,15,.2); }
+.robot-head > i { width: 18px; height: 18px; border-radius: 50%; background: var(--blue); border: 3px solid var(--ink); box-shadow: 0 0 0 4px var(--lime); }
+.robot-head b { position: absolute; left: 50%; bottom: 12px; translate: -50% 0; color: var(--pink); font-size: 15px; white-space: nowrap; }
+.robot-neck { width: 38px; height: 25px; margin-top: -15px; border: 3px solid var(--ink); background: var(--lime); }
+.robot-body { position: relative; width: 125px; height: 76px; margin-top: -8px; display: grid; place-items: center; border: 3px solid var(--ink); border-radius: 18px 18px 28px 28px; background: var(--blue); color: #fff; box-shadow: 6px 6px 0 rgba(20,17,15,.2); }
+.robot-body span { font-size: 30px; }
+.robot-body small { position: absolute; bottom: 5px; color: #dfe7ff; font-size: 8px; letter-spacing: 1px; }
+.robot-arm { position: absolute; top: 145px; width: 55px; height: 14px; border: 3px solid var(--ink); border-radius: 999px; background: var(--pink); }
+.robot-arm-left { left: 36px; rotate: 26deg; }
+.robot-arm-right { right: 36px; rotate: -26deg; }
+
+/* 小艺 */
+.xiaoyi-orb { position: relative; width: 150px; height: 150px; display: grid; place-items: center; border: 3px solid var(--ink); border-radius: 50%; background: radial-gradient(circle at 35% 28%, #fff, #8fe7ff 36%, #4186ff 78%); box-shadow: 0 0 0 12px rgba(255,255,255,.4), 0 12px 0 rgba(20,17,15,.18); animation: xiaoyiFloat 3.2s ease-in-out infinite; }
+.xiaoyi-orb::before, .xiaoyi-orb::after { content: ""; position: absolute; width: 26px; height: 14px; top: 58px; border: 3px solid var(--ink); border-radius: 50%; background: #fff; }
+.xiaoyi-orb::before { left: 34px; }
+.xiaoyi-orb::after { right: 34px; }
+.xiaoyi-orb span { position: relative; z-index: 2; margin-top: 94px; color: var(--ink); font-size: 18px; font-weight: 900; }
+.xiaoyi-orb i { position: absolute; width: 9px; height: 9px; top: 64px; left: 59px; z-index: 3; border-radius: 50%; background: var(--ink); box-shadow: 42px 0 var(--ink); }
+.xiaoyi-spark { position: absolute; color: var(--pink); font-size: 31px; font-weight: 900; }
+.spark-1 { top: 44px; left: 37px; }
+.spark-2 { right: 38px; bottom: 46px; color: var(--lime); }
+.xiaoyi-note { position: absolute; right: 18px; bottom: 27px; padding: 8px 10px; border: 2px solid var(--ink); border-radius: 10px; background: #fff; color: var(--ink-2); font-size: 10px; font-weight: 800; line-height: 1.35; rotate: 4deg; }
+@keyframes xiaoyiFloat { 50% { translate: 0 -7px; } }
+
+.mascot-rules { border-top: 2px solid var(--ink); }
+.mascot-rules-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 60px; align-items: start; }
+.mascot-rules h2 { margin: 0; font-size: clamp(32px, 4.5vw, 58px); line-height: 1.1; letter-spacing: -1.8px; }
+.mascot-rules h2 em { color: var(--pink); font-style: normal; }
+.mascot-rules-copy { color: var(--ink-2); font-size: 15px; line-height: 1.85; }
+.mascot-rules-copy p { margin: 0 0 16px; }
+.mascot-rules-copy b { color: var(--ink); background: linear-gradient(transparent 62%, var(--lime) 62%); }
+.mascot-source-note { color: var(--ink-3); font-size: 12.5px; }
+.mascot-finale { padding: clamp(80px, 12vw, 150px) clamp(18px, 4vw, 54px); text-align: center; border-top: 2px solid var(--ink); background: radial-gradient(circle at 20% 20%, rgba(255,79,123,.14), transparent 45%), radial-gradient(circle at 80% 70%, rgba(43,92,255,.14), transparent 45%), var(--paper); }
+.mascot-finale h2 { margin: 0 0 36px; font-size: clamp(30px, 5vw, 64px); line-height: 1.1; letter-spacing: -2px; }
+.mascot-finale h2 em { color: var(--blue); font-style: normal; }
+.mascot-finale .hero-cta { justify-content: center; }
+@media (max-width: 980px) {
+  .mascot-hero { grid-template-columns: 1fr; }
+  .mascot-hero-badge { justify-self: start; width: 180px; height: 180px; }
+  .mascot-hero-badge span { font-size: 30px; }
+  .mascot-grid { grid-template-columns: 1fr; }
+  .mascot-card { display: grid; grid-template-columns: minmax(220px, .75fr) 1fr; rotate: 0 !important; }
+  .mascot-art { height: auto; min-height: 260px; border-right: 2px solid var(--ink); border-bottom: 0; }
+  .mascot-rules-grid { grid-template-columns: 1fr; gap: 24px; }
+}
+@media (max-width: 620px) {
+  .mascot-hero h1 { letter-spacing: -1.8px; }
+  .mascot-card { display: block; }
+  .mascot-art { min-height: 250px; border-right: 0; border-bottom: 2px solid var(--ink); }
+  .mascot-hero-badge { width: 150px; height: 150px; }
+}
