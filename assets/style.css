@@ -232,6 +232,8 @@ b, em { font-style: normal; }
   height: 480px;
   display: grid;
   place-items: center;
+  /* 裁剪装饰圆环，防止超出视口把文档撑宽导致横向拖动 */
+  overflow: hidden;
 }
 .phone {
   position: relative;
