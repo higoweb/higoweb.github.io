@@ -1125,6 +1125,8 @@ b, em { font-style: normal; }
   font-weight: 900;
   margin: 0 0 40px;
 }
+/* 标题居中，按钮行也要居中，否则三个按钮会贴左边 */
+.finale .hero-cta { justify-content: center; }
 
 /* ===================== 页脚 ===================== */
 .foot {
