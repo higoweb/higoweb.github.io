@@ -17,6 +17,10 @@
   --shadow-sm: 3px 3px 0 var(--ink);
   --r: 18px;
   --maxw: 1180px;
+  --sec-pad: clamp(18px, 4vw, 54px);
+  /* 背景铺满整行、内容仍居中定宽时用的左右内边距。
+     用 100%（滚动条存在时按可见宽度算）而不是 100vw，避免内容整体偏移。 */
+  --bleed-pad: max(var(--sec-pad), calc((100% - var(--maxw)) / 2 + var(--sec-pad)));
 }
 
 * { box-sizing: border-box; }
@@ -662,8 +666,9 @@ b, em { font-style: normal; }
 
 /* ===================== 通用段落 ===================== */
 .sec {
-  padding: clamp(64px, 9vw, 130px) clamp(18px, 4vw, 54px);
-  max-width: var(--maxw);
+  /* 背景铺满整行，内容宽度靠内边距维持，与 .hero / .page-hero 对齐 */
+  padding: clamp(64px, 9vw, 130px) var(--bleed-pad);
+  max-width: none;
   margin: 0 auto;
   position: relative;
 }
@@ -1254,7 +1259,7 @@ b, em { font-style: normal; }
 }
 .page-hero h1 em { color: var(--blue); font-style: normal; }
 .page-hero p:not(.kicker) { max-width: 650px; margin: 0; color: var(--ink-2); font-size: clamp(17px, 2vw, 21px); }
-.page-hero-dark { max-width: none; padding-left: max(18px, calc((100vw - var(--maxw)) / 2 + 54px)); padding-right: max(18px, calc((100vw - var(--maxw)) / 2 + 54px)); background: var(--ink); color: var(--paper); }
+.page-hero-dark { max-width: none; padding-left: var(--bleed-pad); padding-right: var(--bleed-pad); background: var(--ink); color: var(--paper); }
 .page-hero-dark h1 em { color: var(--pink); }
 .page-hero-dark p:not(.kicker) { color: #b7ada2; }
 .page-hero + .sec { padding-top: 80px; }
