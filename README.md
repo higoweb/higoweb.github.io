@@ -77,6 +77,7 @@ index.html         单页结构
 assets/style.css   样式（奶油纸感 + 粗黑字 + 贴纸拼贴）
 assets/app.js      交互（标语机 / 型号生成 / 超级终端 / 打字机 / 彩蛋）
 bugp.png           BUGP 组织 logo
+favicon.* / icon-*.png  站点图标（见下）
 ```
 
 本地预览：直接双击 `index.html`，或者
@@ -87,6 +88,24 @@ python -m http.server 8765
 ```
 
 部署：推送到 `main`，GitHub Pages 自动发布。
+
+***
+
+## 图标
+
+站点图标是导航栏那块黑色「HIGO」贴纸的缩小版：墨黑圆角方块 + 奶白粗体 H，
+右边那笔改成小写 i 的样式（短竖 + 圆点）并用鸿蒙蓝 —— 读起来就是 H + i = Hi，16px 下依然认得出。
+
+| 文件 | 用途 |
+| --- | --- |
+| `favicon.svg` | 现代浏览器首选，矢量，高分屏不糊 |
+| `favicon.ico` | 16/24/32/48/64 多尺寸，老浏览器和 `/favicon.ico` 请求兜底 |
+| `apple-touch-icon.png` | 180×180，iOS 添加到主屏 |
+| `icon-192.png` / `icon-512.png` | Android / PWA 安装图标，内容收在 maskable 安全区内 |
+| `site.webmanifest` | 站点名、主题色、图标清单 |
+
+配色：`--ink #14110f`、`--paper #f2efe7` 取自 `assets/style.css`；i 用的是鸿蒙官方蓝 `#007dff`（站内 `--blue` 是 `#2b5cff`，两者故意不同）。
+要改图标，改 `scripts/build-favicon.py` 里的几何参数后重跑 `python scripts/build-favicon.py`（依赖 Pillow），再手动同步 `favicon.svg`。
 
 ***
 
